@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/images/favicon-32x32.png"
+    />
+
+    <title>
+      Frontend Mentor | Newsletter sign-up form with success message
+    </title>
+
+    <link rel="stylesheet" href="assets/style.css" />
+    <link
+      href="https://fonts.googleapis.com/css?family=Roboto:100,200,300,regular,500,600,700,800,900,100italic,200italic,300italic,italic,500italic,600italic,700italic,800italic,900italic"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <main>
+      <section class="img-content" id="logo">
+        <picture>
+          <source
+            media="(min-width: 1025px)"
+            srcset="assets/images/illustration-sign-up-desktop.svg"
+          />
+          <source
+            media="(min-width: 768px)"
+            srcset="assets/images/illustration-sign-up-tablet.svg"
+          />
+          <img
+            src="assets/images/illustration-sign-up-mobile.svg"
+            alt="Logo Image"
+            class="img-logo"
+          />
+        </picture>
+      </section>
+
+      <section class="main-content" id="main">
+        <div class="info-container">
+          <h1>Stay update!</h1>
+          <p>Join 60,000+ product managers receiving monthly updates on:</p>
+          <ul class="benefits">
+            <li class="benefit">
+              <img src="assets/images/icon-list.svg" alt="icon" />
+              <span>Product discovery and building what matters </span>
+            </li>
+            <li class="benefit">
+              <img src="assets/images/icon-list.svg" alt="icon" />
+              <span>Measuring to ensure updates are a success </span>
+            </li>
+            <li class="benefit">
+              <img src="assets/images/icon-list.svg" alt="icon" />
+              <span>And much more!</span>
+            </li>
+          </ul>
+        </div>
+        <form id="subscribe-form">
+          <div class="form-group">
+            <label for="email"> Email Address <span id="error"></span> </label>
+            <input id="email" placeholder="someone@mail.com" type="email" />
+          </div>
+          <button type="submit" class="btn">
+            Subscribe to monthly newsletter
+          </button>
+        </form>
+      </section>
+
+      <section class="success-content hidden" id="success">
+        <img
+          src="assets/images/icon-list.svg"
+          alt="sucess-icon"
+          img="success-img-icon"
+        />
+        <h2>Thanks For Subscribing</h2>
+        <p>
+          A confirmation email has been sent to
+          <span id="registered-email"></span>. Please open it and click the
+          button inside to confirm your subscription.
+        </p>
+        <button id="dismiss-page" class="btn">Dismiss message</button>
+        <div class="attribution">
+          Challenge by
+          <a href="https://www.frontendmentor.io?ref=challenge" target="_blank"
+            >Frontend Mentor</a
+          >. Coded by
+          <a href="https://www.frontendmentor.io/profile/meandrewaprianto"
+            >Moh. Andrew Aprianto Putera</a
+          >.
+        </div>
+      </section>
+    </main>
+
+    <script src="assets/script.js"></script>
+  </body>
+</html>
