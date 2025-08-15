@@ -8,6 +8,7 @@ const registeredEmail = document.getElementById("registered-email");
 const dismissBtn = document.getElementById("dismiss-page");
 
 let emailRegister = "";
+errorMsg.textContent = "";
 
 form.addEventListener("submit", function (e) {
   e.preventDefault();
