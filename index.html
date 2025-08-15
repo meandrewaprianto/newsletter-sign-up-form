@@ -61,8 +61,15 @@
         </div>
         <form id="subscribe-form">
           <div class="form-group">
-            <label for="email"> Email Address <span id="error"></span> </label>
-            <input id="email" placeholder="someone@mail.com" type="email" />
+            <label for="email">
+              Email Address <span id="error"></span>Error</label
+            >
+            <input
+              id="email"
+              name="email"
+              placeholder="someone@mail.com"
+              type="email"
+            />
           </div>
           <button type="submit" class="btn">
             Subscribe to monthly newsletter
@@ -71,11 +78,7 @@
       </section>
 
       <section class="success-content hidden" id="success">
-        <img
-          src="assets/images/icon-list.svg"
-          alt="sucess-icon"
-          img="success-img-icon"
-        />
+        <img src="assets/images/icon-list.svg" alt="sucess-icon" />
         <h2>Thanks For Subscribing</h2>
         <p>
           A confirmation email has been sent to
